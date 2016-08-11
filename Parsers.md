@@ -3,7 +3,11 @@
 A parser written to retrieve data from NEA's _2-Hour Nowcast_ dataset.
 
 ### Usage
-Create a new instance of the class, then use `.Fetch()` to retrieve the data.
+Create a new instance of the class using `new NEA_2HRNWCST(Context context)`, then use `.Fetch()` to retrieve the data.
+
+`//Example code for creating a new instance of the class`
+
+`NEA_2HRNWCST parser = new NEA_2HRNWCST(this);`
 
 Data is stored in the following variables:
 * `Array_Area`, of type `ArrayList<String>` 
