@@ -1,9 +1,10 @@
-# com.plus.sg.Parsers.NEA_2HRNWCST
+# com.plus.sg.Parsers.NEA.NEA_2HRNWCST
 ### Summary
 A parser written to retrieve data from NEA's _2-Hour Nowcast_ dataset.
 
 ### Usage
 Create a new instance of the class, then use `.Fetch()` to retrieve the data.
+
 Data is stored in the following variables:
 * `Array_Area`, of type `ArrayList<String>` 
 
